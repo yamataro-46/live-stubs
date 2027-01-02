@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#D94F30"/>
+  <!-- チケット（右に半券。上下に半円の切り込み） -->
+  <g transform="rotate(-8 90 90)">
+    <path fill="#FFFDF7" d="M30 50h88a9 9 0 0 0 18 0h14a6 6 0 0 1 6 6v68a6 6 0 0 1-6 6h-14a9 9 0 0 0-18 0H30a6 6 0 0 1-6-6V56a6 6 0 0 1 6-6z"/>
+    <path d="M127 62v56" stroke="#CFC6B6" stroke-width="3" stroke-dasharray="5 5"/>
+    <!-- 音符 -->
+    <path fill="#D94F30" d="M88 64v36.5a11 11 0 1 1-6-9.8V72l-22 5v29.5a11 11 0 1 1-6-9.8V70.5z"/>
+    <!-- 半券のスタンプ -->
+    <circle cx="145" cy="90" r="9" fill="none" stroke="#C0392B" stroke-width="3"/>
+  </g>
+</svg>
